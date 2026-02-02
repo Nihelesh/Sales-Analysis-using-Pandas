@@ -68,11 +68,12 @@ The dataset contains online order information with the following columns:
 
 🧠 Skills Demonstrated
 
-Pandas DataFrame operations
-Data cleaning & preprocessing
-GroupBy aggregations
-DateTime handling
-Sorting & filtering
+Pandas,
+DataFrame operations,
+Data cleaning & preprocessing,
+GroupBy aggregations,
+DateTime handling,
+Sorting & filtering,
 Analytical thinking
 
 📌 Author
